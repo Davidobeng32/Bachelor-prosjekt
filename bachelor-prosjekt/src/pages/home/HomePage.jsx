@@ -58,6 +58,17 @@ function HomePage() {
             </a>
           </div>
         </div>
+
+        <div className="system-note">
+          <span>Note:</span> This remote control system allows you to operate lab equipment and access monitoring systems away from the physical laboratory. All actions are logged for security and compliance purposes.
+        </div>
+
+        <div className="reset-warning">
+          <div>
+            <span>Warning:</span> Use the reset button only when systems are not functioning properly. This will restart critical lab equipment and clear any error states.
+          </div>
+          <button className="reset-button">Reset Lab System</button>
+        </div>
       </div>
     </>
   );

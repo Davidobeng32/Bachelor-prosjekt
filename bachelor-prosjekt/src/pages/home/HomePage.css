@@ -16,14 +16,15 @@
 .control-panel-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
+  column-gap: 20px;
+  row-gap: 20px;
+  margin-top: 40px;
 }
 
 .control-panel-container {
   background-color: white;
   border: 2px solid rgba(175, 175, 175, 0.4);
   border-radius: 15px;
-  margin-top: 40px;
   padding: 0px 25px;
   line-height: 25px;
   transition: border-color 0.15s, box-shadow 0.15s;
@@ -118,5 +119,52 @@
 }
 
 .item-link:active {
+  opacity: 0.8;
+}
+
+.system-note {
+  background-color: rgb(239, 247, 255);
+  border: 1px solid rgb(152, 200, 255);
+  border-radius: 15px;
+  font-size: 14px;
+  padding: 30px;
+  margin: 40px 0px;
+  line-height: 23px;
+}
+
+.reset-warning {
+  background-color: rgb(255, 245, 245);
+  border: 1px solid rgb(255, 183, 183);
+  border-radius: 15px;
+  font-size: 14px;
+  padding: 30px;
+  margin-bottom: 40px;
+  line-height: 23px;
+}
+
+.system-note span,
+.reset-warning span {
+  font-weight: 700;
+}
+
+.reset-button {
+  background-color: rgb(220, 0, 0);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 0px;
+  margin-top: 15px;
+  width: 100%;
+
+  transition: opacity 0.15s;
+}
+
+.reset-button:hover {
+  opacity: 0.9;
+}
+
+.reset-button:active {
   opacity: 0.8;
 }
