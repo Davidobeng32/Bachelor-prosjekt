@@ -1,0 +1,122 @@
+.home-page {
+  margin: 0px 50px;
+}
+
+.control-panel-header {
+  font-size: 29px;
+  font-weight: 500;
+  margin-top: 50px;
+  margin-bottom: 12px;
+}
+
+.control-panel-subheader {
+  color: rgb(50, 50, 50);
+}
+
+.control-panel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.control-panel-container {
+  background-color: white;
+  border: 2px solid rgba(175, 175, 175, 0.4);
+  border-radius: 15px;
+  margin-top: 40px;
+  padding: 0px 25px;
+  line-height: 25px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.julabo-chiller-container:hover  {
+  border-color: rgb(0, 110, 255);
+  box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.2);
+}
+
+.current-tests-container:hover {
+  border-color: rgb(0, 190, 0);
+  box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.2);
+}
+
+.historical-container:hover {
+  border-color: rgb(189, 0, 189);
+  box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.2);
+}
+
+.terminal-container:hover {
+  border-color: rgb(95, 95, 95);
+  box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.2);
+}
+
+.control-panel-container span {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chiller-icon-container{
+  background-color: rgb(205, 238, 255);
+}
+
+.current-tests-icon-container {
+  background-color: rgb(219, 255, 214);
+}
+
+.historical-icon-container {
+  background-color: rgb(243, 216, 255);
+}
+
+.terminal-icon-container {
+  background-color: rgb(228, 228, 228);
+}
+
+.chiller-icon-image {
+  height: 40px;
+}
+
+.current-tests-icon-image,
+.historical-icon-image,
+.terminal-icon-image {
+  height: 35px;
+}
+
+.item-title {
+  font-weight: 500;
+}
+
+.item-description {
+  color: grey;
+  margin-bottom: 20px;
+}
+
+.item-link {
+  background-color: black;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 0px;
+  margin-bottom: 20px;
+  text-decoration: none;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.15s;
+}
+
+.item-link:hover {
+  opacity: 0.9;
+}
+
+.item-link:active {
+  opacity: 0.8;
+}

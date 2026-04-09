@@ -1,9 +1,9 @@
 import './LoginPage.css';
 import { ShootingStar } from '../effects/ShootingStar';
 
-function Loginpage() {
+function LoginPage() {
   return (
-    <>
+    <div className="login-page">
       <ShootingStar />
 
       <div className="login-container">
@@ -36,12 +36,16 @@ function Loginpage() {
             />
           </div>
 
-          <a href="/forgot-password"><p className="forgot-password">Forgot password?</p></a>
+          <div className="forgot-container">
+            <a href="/forgot-password" className="forgot-link">
+              Forgot your password?
+            </a>
+          </div>
           <button type="submit" className="sign-in-button">Sign In</button>
         </form>
       </div>
-    </>
+    </div>
   );
 }
 
-export default Loginpage;
+export default LoginPage;

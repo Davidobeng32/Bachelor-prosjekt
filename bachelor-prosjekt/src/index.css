@@ -7,21 +7,7 @@
 body {
   font-family: roboto, Arial;
   background-color: rgb(245, 249, 253);
-  
-  height: 100vh;
   margin: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  /*Shooting Star Effects*/
-  min-height: 100vh;
-  background: linear-gradient(to bottom, #0b0b2b, #1b2735 70%, #090a0f);
-  overflow: hidden;
-}
-
-h1 {
-  margin: 0px;
 }
 
 a {

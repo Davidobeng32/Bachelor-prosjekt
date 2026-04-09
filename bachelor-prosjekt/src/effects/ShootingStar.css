@@ -1,13 +1,16 @@
-
 .stars {
   position: fixed;
   top: 0;
   left: 0;
   width: 1px;
   height: 1px;
-  position: absolute;
   background: white;
-  box-shadow: 2vw 5vh 2px white, 10vw 8vh 2px white, 15vw 15vh 1px white,
+  animation: twinkle 8s infinite linear;
+  z-index: 0;
+  pointer-events: none;
+
+  box-shadow:
+    2vw 5vh 2px white, 10vw 8vh 2px white, 15vw 15vh 1px white,
     22vw 22vh 1px white, 28vw 12vh 2px white, 32vw 32vh 1px white,
     38vw 18vh 2px white, 42vw 35vh 1px white, 48vw 25vh 2px white,
     53vw 42vh 1px white, 58vw 15vh 2px white, 63vw 38vh 1px white,
@@ -20,39 +23,70 @@
     65vw 72vh 2px white, 70vw 85vh 1px white, 75vw 78vh 2px white,
     80vw 92vh 1px white, 85vw 82vh 2px white, 90vw 88vh 1px white,
     95vw 75vh 2px white;
-  animation: twinkle 8s infinite linear;
+}
+
+.stars::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  background: white;
+  animation: twinkle 6s infinite linear reverse;
+
+  box-shadow:
+    8vw 12vh 2px white, 16vw 18vh 1px white, 24vw 25vh 2px white,
+    33vw 15vh 1px white, 41vw 28vh 2px white, 49vw 35vh 1px white,
+    57vw 22vh 2px white, 65vw 42vh 1px white, 73vw 28vh 2px white,
+    81vw 48vh 1px white, 89vw 32vh 2px white, 97vw 45vh 1px white,
+    3vw 68vh 2px white, 11vw 75vh 1px white, 19vw 82vh 2px white,
+    27vw 88vh 1px white, 35vw 72vh 2px white, 43vw 85vh 1px white,
+    51vw 92vh 2px white, 59vw 78vh 1px white;
 }
 
 .shooting-star {
-  position: absolute;
+  position: fixed;
   width: 100px;
   height: 2px;
   background: linear-gradient(90deg, white, transparent);
   animation: shoot 3s infinite ease-in;
   z-index: 0;
+  pointer-events: none;
 }
 
-.shooting-star:nth-child(1) {
+.shooting-star:nth-of-type(2) {
   top: 20%;
   left: -100px;
   animation-delay: 0s;
 }
 
-.shooting-star:nth-child(2) {
+.shooting-star:nth-of-type(3) {
   top: 35%;
   left: -100px;
   animation-delay: 1s;
 }
 
-.shooting-star:nth-child(3) {
+.shooting-star:nth-of-type(4) {
   top: 50%;
   left: -100px;
   animation-delay: 2s;
 }
 
+.shooting-star:nth-of-type(5) {
+  top: 65%;
+  left: -100px;
+  animation-delay: 1.5s;
+}
+
+.shooting-star:nth-of-type(6) {
+  top: 80%;
+  left: -100px;
+  animation-delay: 2.5s;
+}
+
 @keyframes twinkle {
-  0%,
-  100% {
+  0%, 100% {
     opacity: 0.8;
   }
   50% {
@@ -69,21 +103,4 @@
     transform: translateX(120vw) translateY(50vh) rotate(25deg);
     opacity: 0;
   }
-}
-
-/* Additional twinkling stars with different animation timing */
-.stars::after {
-  content: "";
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  background: white;
-  box-shadow: 8vw 12vh 2px white, 16vw 18vh 1px white, 24vw 25vh 2px white,
-    33vw 15vh 1px white, 41vw 28vh 2px white, 49vw 35vh 1px white,
-    57vw 22vh 2px white, 65vw 42vh 1px white, 73vw 28vh 2px white,
-    81vw 48vh 1px white, 89vw 32vh 2px white, 97vw 45vh 1px white,
-    3vw 68vh 2px white, 11vw 75vh 1px white, 19vw 82vh 2px white,
-    27vw 88vh 1px white, 35vw 72vh 2px white, 43vw 85vh 1px white,
-    51vw 92vh 2px white, 59vw 78vh 1px white;
-  animation: twinkle 6s infinite linear reverse;
 }
