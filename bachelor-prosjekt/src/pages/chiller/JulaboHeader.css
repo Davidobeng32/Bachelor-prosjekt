@@ -1,0 +1,31 @@
+.julabo-header {
+  background-color: white;
+  border-bottom: 2px solid rgba(175, 175, 175, 0.4);
+  box-shadow: 0px 0.2px 3px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 20px 0px;
+}
+
+.back-link {
+  color: black;
+  border: 1px solid rgba(175, 175, 175, 0.4);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  column-gap: 5px;
+  padding: 8px 15px;
+  margin-left: 50px;
+}
+
+.left-arrow-icon {
+  height: 15px;
+}
+
+.header-title {
+  font-size: 24px;
+  font-weight: 450;
+  margin-left: 15px;
+}
